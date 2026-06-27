@@ -6,47 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy | Ark Forge Labs, LLC</title>
 
-    <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            max-width: 900px;
-            margin: 40px auto;
-            padding: 0 20px;
-            line-height: 1.7;
-            color: #333;
-            background: #fafafa;
-        }
-
-        h1, h2 {
-            color: #111;
-        }
-
-        h1 {
-            border-bottom: 2px solid #ddd;
-            padding-bottom: 10px;
-        }
-
-        .updated {
-            color: #777;
-            margin-bottom: 30px;
-        }
-
-        section {
-            margin-bottom: 35px;
-        }
-
-        footer {
-            margin-top: 60px;
-            font-size: .9em;
-            color: #777;
-            border-top: 1px solid #ddd;
-            padding-top: 20px;
-        }
-
-        a {
-            color: #0a66c2;
-        }
-    </style>
 </head>
 
 <body>
